@@ -1,0 +1,153 @@
+.home {
+  min-height: calc(100vh - 70px);
+  padding: 2.25rem 1rem 2.5rem;
+}
+
+.hero {
+  text-align: center;
+  color: #0f172a;
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 2.5rem 1rem 1.4rem;
+}
+
+.hero h1 {
+  font-size: clamp(2rem, 6vw, 3.3rem);
+  margin: 0 0 1rem 0;
+  letter-spacing: -0.5px;
+}
+
+.hero p {
+  font-size: clamp(1rem, 2.2vw, 1.25rem);
+  margin: 0;
+  color: #475569;
+}
+
+.user-greeting {
+  background: rgba(255, 255, 255, 0.82);
+  backdrop-filter: blur(8px);
+  margin: 1.7rem auto;
+  padding: 1.75rem;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border);
+  max-width: 760px;
+  box-shadow: var(--shadow-md);
+}
+
+.user-greeting h2 {
+  color: #0f172a;
+  margin-top: 0;
+}
+
+.user-greeting p {
+  color: #475569;
+  margin: 1rem 0;
+}
+
+.role-info {
+  background-color: var(--surface-muted);
+  border: 1px solid var(--border);
+  padding: 1.5rem;
+  border-radius: var(--radius-md);
+  margin-top: 1.5rem;
+}
+
+.role-info h3 {
+  color: #0f172a;
+  margin-top: 0;
+}
+
+.role-info p {
+  color: #475569;
+}
+
+.action-link {
+  display: inline-block;
+  color: var(--primary);
+  text-decoration: none;
+  font-weight: 700;
+  margin-top: 1rem;
+  transition: color 0.2s ease;
+}
+
+.action-link:hover {
+  color: var(--primary-strong);
+  text-decoration: underline;
+}
+
+.auth-prompt {
+  text-align: center;
+  background: rgba(255, 255, 255, 0.82);
+  backdrop-filter: blur(8px);
+  margin: 1.7rem auto;
+  padding: 2.5rem 1.75rem;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border);
+  max-width: 760px;
+  box-shadow: var(--shadow-md);
+}
+
+.auth-prompt h2 {
+  color: #0f172a;
+  margin-top: 0;
+}
+
+.auth-prompt p {
+  color: #475569;
+  margin: 1rem 0;
+}
+
+.auth-buttons {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  margin-top: 2rem;
+  flex-wrap: wrap;
+}
+
+.btn {
+  padding: 0.8rem 1.6rem;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 0.95rem;
+  transition: transform 0.2s ease, filter 0.2s ease;
+  display: inline-block;
+}
+
+.login-btn {
+  background: linear-gradient(135deg, var(--primary), var(--primary-strong));
+  color: white;
+  box-shadow: 0 10px 24px rgba(79, 70, 229, 0.28);
+}
+
+.login-btn:hover {
+  transform: translateY(-2px);
+  filter: brightness(0.97);
+}
+
+.register-btn {
+  background: #fff;
+  color: #0f172a;
+  border: 1px solid var(--border);
+}
+
+.register-btn:hover {
+  transform: translateY(-2px);
+  background: #f8fafc;
+}
+
+@media (max-width: 768px) {
+  .home {
+    padding-top: 1.5rem;
+  }
+
+  .hero {
+    padding-top: 1.2rem;
+  }
+
+  .auth-prompt,
+  .user-greeting {
+    padding: 1.3rem;
+  }
+}
